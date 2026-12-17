@@ -4,7 +4,7 @@ A lightweight GitHub Pages portal for opening cloud-hosted Android app testing s
 
 ## How it works
 
-- GitHub stores the static website.
+- GitHub stores the static website and deployment workflow.
 - GitHub Pages hosts the launcher page.
 - A cloud Android provider runs the APK and streams the interactive session.
 - This repository does not store or execute APK files.
@@ -12,12 +12,13 @@ A lightweight GitHub Pages portal for opening cloud-hosted Android app testing s
 ## Publish with GitHub Pages
 
 1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then save.
-4. After GitHub publishes the site, open the Pages URL shown in Settings → Pages.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. The workflow in `.github/workflows/pages.yml` deploys the site automatically whenever changes are pushed to `main`.
+4. Open the Pages URL shown in Settings → Pages after the workflow completes.
 
 ## Providers
 
+- [Spawndroid](https://app.spawndroid.io/) — check current free-plan limits, file-size limits, and session restrictions.
 - [Genymotion Cloud](https://www.genymotion.com/product-cloud/)
 - [Appetize](https://appetize.io/)
 
