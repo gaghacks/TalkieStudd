@@ -1,4 +1,0 @@
-<resources>
-    <string name="app_name">Talkie Opening Studio</string>
-    <string name="accessibility_service_description">Shows your saved replacement opening over matching text in Talkie. Text is processed locally on this device.</string>
-</resources>
