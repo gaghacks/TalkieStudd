@@ -1,0 +1,30 @@
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--line:#26324b;--text:#f3f6ff;--muted:#a5b0c7;--accent:#9b8cff;--mint:#8be5cb}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#28315a 0,transparent 55%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+.shell{width:min(900px,calc(100% - 36px));margin:auto}
+.top{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:750;text-decoration:none;letter-spacing:.2px}
+.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--accent),#6e9bff);color:#101326}
+.muted,footer{color:var(--muted)}
+.repo{font-size:13px;color:var(--muted);text-decoration:none}
+.repo:hover,.provider a:hover{color:white}
+.hero{padding:76px 0 42px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--mint);margin:0 0 12px}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.04;letter-spacing:-3px;margin:0}
+h1 span{color:var(--accent)}
+.intro{max-width:650px;color:var(--muted);font-size:17px;margin:22px 0 0}
+.panel,.notice{background:linear-gradient(145deg,#151e33,#101729);border:1px solid var(--line);border-radius:20px;padding:26px;margin:0 0 22px}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+h2{font-size:21px;margin:0;letter-spacing:-.4px}
+.status{font-size:11px;color:var(--mint);border:1px solid #8be5cb55;border-radius:999px;padding:5px 10px;white-space:nowrap}
+.provider{display:flex;gap:17px;padding:21px 0;border-top:1px solid var(--line)}
+.provider-icon{flex:0 0 44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#6d65b8;color:white;font-size:22px;font-weight:800}
+.provider-icon.appetize{background:#237f75}
+.provider-copy h3{margin:0 0 4px;font-size:17px}
+.provider-copy p{margin:0 0 9px;color:var(--muted);font-size:14px}
+.provider a{color:#b8adff;font-weight:650;font-size:14px;text-decoration:none}
+.notice{padding:22px 26px}
+.notice h2{font-size:18px}
+.notice ul{color:var(--muted);padding-left:20px;margin-bottom:0}
+footer{display:flex;justify-content:space-between;gap:12px;padding:12px 2px 34px;font-size:12px}
+@media(max-width:560px){.hero{padding:54px 0 32px}h1{letter-spacing:-2px}.panel{padding:20px}.panel-head{align-items:flex-start;flex-direction:column}.repo{font-size:12px}footer{flex-direction:column}.provider{gap:12px}}
